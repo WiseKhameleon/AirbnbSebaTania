@@ -3,17 +3,20 @@
 <head>
     <!-- Meta -->
     <meta charset="UTF-8">
-    <meta name="author" content="Bellevue Theme"/>
+    <meta name="author" content="Seba & Tania"/>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <meta name="keywords"
-          content="html, html5, SEO, responsive, creative, fullscreen, business, small business, multi purpose, bootstrap, bootstrap 4, google material design, material design, metro, metronic, start-up, ui/ux, html template, css3, css, branding, creative design, multipurpose, multi-purpose, parallax, personal, consulting, masonry, grid, carousel, agency, construction, ecommerce, landing, event, medical, real-estate">
-    <meta name="description"
-          content="Bellevue is a Professional Creative Template. Bellevue is a Powerful Responsive Multi-Purpose HTML5 CSS3 Template. Build whatever you like with this Template. We have included 6+ ready-to-use Homepages. Whatever device you're using, your site will run perfectly. This template is fully responsive for all devices. Bellevue is coded with clean, beautiful, and valid W3C-compliant HTML."/>
-    <meta property="og:title" content="Bellevue || Beach Hotel Bootstrap 5 Template"/>
+    <meta name="keywords" content="Viña del Mar, Airbnb, departamento, arriendo, alojamiento, Reloj de Flores, Metro Miramar, Viana 33, apartment rental Chile">
+    <meta name="description" content="Entire apartment with rooftop sea-view terrace at Viana 33, Viña del Mar, Chile. Steps from Miramar Metro, the Flower Clock and San Martín Street. Book on Airbnb or Booking.com."/>
+    <meta property="og:description" content="Entire apartment with rooftop sea-view terrace at Viana 33, Viña del Mar, Chile. Steps from Miramar Metro, the Flower Clock and San Martín Street. Book on Airbnb or Booking.com."/>
+    <meta property="og:image" content="https://wisekhameleon.github.io/AirbnbSebaTania/assets/images/top-header-banner-img.png"/>
+    <meta property="og:type" content="website"/>
+    <meta name="theme-color" content="#074365"/>
+    <meta property="og:title" content="Seba & Tania · Your Airbnb near the Flower Clock - Viña del Mar"/>
     <!-- SITE TITLE -->
     <title>Seba & Tania || Our AIRBNB</title>
     <!-- Favicon Icon -->
+    <link rel="icon" type="image/png" href="assets/images/logo/logo-blue.png">
+    <link rel="apple-touch-icon" href="assets/images/logo/logo-blue.png">
     <!--    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon/favicon-1.png">-->
     <!--    <link rel="icon" type="image/png" href="assets/images/favicon/favicon-2.png" sizes="32x32">-->
     <!--    <link rel="icon" type="image/png" href="assets/images/favicon/favicon-3.png" sizes="16x16">-->
@@ -39,6 +42,7 @@
     <!-- Style CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/mobile-fixes.css">
 
     <!-- jQuery JS -->
     <script src="assets/js/jquery-3.6.0.min.js"></script>
@@ -50,7 +54,8 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2578423485218635"
      crossorigin="anonymous"></script>
 </head>
-<body>
+<body class="has-book-bar">
+<nav class="mobile-book-bar" aria-label="Book"><a class="b-airbnb" href="https://www.airbnb.com/h/sebatania" target="_blank" rel="noopener">Book on Airbnb</a><a class="b-booking" href="https://www.booking.com/hotel/cl/seba-amp-tania.en-gb.html?label=gen173nr-10CAsoL0IOc2ViYS1hbXAtdGFuaWFIM1gEaC-IAQGYATO4ARfIARXYAQPoAQH4AQGIAgGoAgG4Asn-ksoGwAIB0gIkZDI4OWM2YmItYjJhMy00ZjYyLWE0MTctY2FjNWE0ZTQ1Yjc52AIB4AIB&sid=8d5703cd3cf13c93b36a268af97ff883&dist=0&keep_landing=1&sb_price_type=total&type=total&" target="_blank" rel="noopener">Booking.com</a></nav>
 <!-- ======Top Menu Start====== -->
 <div class="thmv-top-nav">
     <header id="navbar_top" class="thmv-navbar-light">
@@ -70,41 +75,17 @@
                         <div class="thmv-nav-menu ms-auto">
                             <div class="button"></div>
                             <ul class="thmv-nav-menu-list">
-                                <li>
-                                    <a href="index.html">Language Selection</a>
-                                </li>
-                                <li class="has-sub"><span class="submenu-button"></span>
-                                    <a href="#">More Info</a>
-                                    <ul>
-                                        <li>
-                                            <a href="why-us.html">Why Us?</a>
-                                        </li>
-                                        <li>
-                                            <a href="tips.html">Tips for Your Stay in Viña del Mar</a>
-                                        </li>
-                                        <li>
-                                            <a href="packages-specials.html">Package Specials</a>
-                                        </li>
-                                        <li>
-                                            <a href="our-menu.html">Menu</a>
-                                        </li>
-                                    </ul>
-                                </li>
-                                <li><a href="#">Features</a></li>
-                                <li>
-                                    <a href="our-blog.html">Blog</a>
-                                </li>
+                                <li><a href="index.html">Language / Idioma</a></li>
+                                <li><a href="index2esp.html">Español</a></li>
+                                <li><a href="tips.html">Local tips (ES)</a></li>
+                                <li><a href="privacy.html">Privacy</a></li>
+                                <li><a href="https://www.airbnb.com/h/sebatania">Book now</a></li>
                             </ul>
                             <div class="d-flex thmv-right-menu">
                                 <ul class="thmv-social">
                                     <li>
                                         <a href="https://www.facebook.com/stapiamaturana/">
                                             <i class="fab fa-facebook-f"></i>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a href="#">
-                                            <i class="fab fa-twitter"></i>
                                         </a>
                                     </li>
                                     <li>
@@ -132,11 +113,14 @@
                         <h6 class="thmv-heading-style">Viana 33 Building</h6>
                         <h1 class="thmv-wel-title thmv-br-none">Come to Viña del Mar!</h1>
                         <p class="thmv-wel-info">Here, summer never ends! You’ll have exciting plans every day.</p>
-                        <a href="tips.html" class="btn-full-filled">Click here to see our Tips!</a>
-                        <p class="thmv-wel-info">You’ll find maps, top attractions, and more!</p>
-                        <a href="https://www.booking.com/hotel/cl/seba-amp-tania.es.html?label=gen173nr-10CAsoL0IOc2ViYS1hbXAtdGFuaWFIM1gEaC-IAQGYATO4ARfIARXYAQPoAQH4AQGIAgGoAgG4Asn-ksoGwAIB0gIkZDI4OWM2YmItYjJhMy00ZjYyLWE0MTctY2FjNWE0ZTQ1Yjc52AIB4AIB&sid=8d5703cd3cf13c93b36a268af97ff883&dist=0&keep_landing=1&sb_price_type=total&type=total&"
-                           class="btn-full-filled">Book via Booking.com</a>
-                        <a href="http://airbnb.com/h/sebatania/" class="btn-full-filled">Book via Airbnb</a>
+                        <div class="btn-actions">
+                            <a href="https://www.airbnb.com/h/sebatania" target="_blank" rel="noopener" class="btn-full-filled btn-airbnb">Book on Airbnb</a>
+                            <a href="https://www.booking.com/hotel/cl/seba-amp-tania.en-gb.html?label=gen173nr-10CAsoL0IOc2ViYS1hbXAtdGFuaWFIM1gEaC-IAQGYATO4ARfIARXYAQPoAQH4AQGIAgGoAgG4Asn-ksoGwAIB0gIkZDI4OWM2YmItYjJhMy00ZjYyLWE0MTctY2FjNWE0ZTQ1Yjc52AIB4AIB&sid=8d5703cd3cf13c93b36a268af97ff883&dist=0&keep_landing=1&sb_price_type=total&type=total&" target="_blank" rel="noopener" class="btn-full-filled btn-booking">Book on Booking.com</a>
+                        </div>
+                        <div class="btn-actions">
+                            <a href="tips.html" class="btn-full-filled">See our local tips</a>
+                        </div>
+                        <p class="thmv-wel-info">Maps, top attractions, this season’s events and more.</p>
                     </div>
                 </div>
                 <div class="col-lg-6 col-md-12 px-0">
@@ -190,10 +174,13 @@
     </section>
     <!-- header-section end -->
 
-    <header> <!-- your hero with slogan "In Viña, summer never ends." --> </header>
+    
 
 <!-- ✅ NEW: Highlighted Map Section -->
 <section class="map-section" style="text-align: center; padding: 30px 20px; background-color: #f8f9fa;">
+    <div class="season-banner" style="margin-bottom:20px;">
+    ☀️ <strong>Summer season 2027:</strong> the Viña del Mar Festival runs <strong>February 22–27</strong> (Gala on February 19) at Quinta Vergara, a few minutes from the apartment. These are the most requested dates — book early!
+  </div>
   <h3 style="font-weight: 600; color: #2A5B7F; margin-bottom: 16px;">📍 Where are we?</h3>
   <p style="max-width: 600px; margin: 0 auto 20px; color: #555;">
     Viana 33, steps from Miramar Metro Station, the Flower Clock (Reloj de Flores), and vibrant San Martín Street.
@@ -237,7 +224,7 @@
                         <a href="https://www.hoteldomusmare.cl" target="_blank"><strong>Domus Mare:</strong></a> Signature cocktails by the sea, in Recreo district.<br>
                         • <a href="https://gour.media/kunstmann-craft-bar-vina/" target="_blank"><strong>Kunstmann Craft Bar</strong></a>: Artisan beer & tapas 🍺<br>
                         • <a href="https://fellini.cl/menu/" target="_blank"><strong>Fellini</strong></a> & <a href="https://donvitoezanoni.cl" target="_blank"><strong>Don Vito e Zanoni</strong></a>: Handmade pasta and wood-fired pizza 🔥<br>
-                        • <a href="https://limperio.cl" target="_blank"><strong>Lima e Imperio</strong></a> (San Martín St.): Authentic Peruvian ceviche and lomo saltado 🇵🇪<br>
+                        • <a href="https://elimperioperuano.cl/lima-ciudad-de-los-reyes/" target="_blank"><strong>Lima e Imperio</strong></a> (San Martín St.): Authentic Peruvian ceviche and lomo saltado 🇵🇪<br>
                         <em>The best guide isn’t in an app—it’s in our welcome guide.</em>
                     </div>
                 </div>
@@ -379,9 +366,9 @@
                         <li><h6>Contact us</h6></li>
                         <li>
                             <a href="mailto:sebastiantm.qf@gmail.com">Sebastián: sebastiantm.qf@gmail.com</a><br>
-                            <a href="tel:+569 7703 4352">+569 7703 4352</a><br>
+                            <a href="tel:+56977034352">+569 7703 4352</a><br>
                             <a href="mailto:tania.dib.sch@gmail.com">Tania: tania.dib.sch@gmail.com</a><br>
-                            <a href="tel:+569 7801 7511">+569 7801 7511</a>
+                            <a href="tel:+56978017511">+569 7801 7511</a>
                         </li>
                     </ul>
                 </div>
@@ -420,11 +407,6 @@
                             </a>
                         </li>
                         <li>
-                            <a href="#">
-                                <i class="fab fa-twitter"></i>
-                            </a>
-                        </li>
-                        <li>
                             <a href="https://www.instagram.com/seba_qf/">
                                 <i class="fab fa-instagram"></i>
                             </a>
@@ -436,7 +418,7 @@
                 >
                     <ul>
                         <li>
-                            <a href="#">Privacy & Policy</a>
+                            <a href="privacy.html">Privacy Policy | Políticas de Privacidad</a>
                         </li>
                     </ul>
                 </div>
@@ -449,7 +431,7 @@
                             <a href="#"><i class="fab fa-cc-mastercard"></i></a>
                         </li>
                         <li>
-                            <a href="#"><i class="fab fa-cc-airbnb"></i></a>
+                            <a href="https://www.airbnb.com/h/sebatania" target="_blank" rel="noopener"><i class="fab fa-cc-airbnb"></i></a>
                         </li>
                     </ul>
                 </div>

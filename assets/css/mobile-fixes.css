@@ -1,0 +1,94 @@
+/* =========================================================
+   Ajustes Seba & Tania: PC + móvil
+   Se carga después de style.css y responsive.css.
+   ========================================================= */
+
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-x: hidden; }
+img { max-width: 100%; height: auto; }
+
+/* ---------- Logo: tamaño razonable en PC ---------- */
+@media (min-width: 992px) {
+    .thmv-logo img { width: 170px; max-width: 170px; }
+    /* El menú queda sobre la portada: dejamos espacio para que no tape el título */
+    .thmv-header-sec .thmv-wel-col { padding-top: 150px !important; }
+}
+
+/* ---------- Botones de reserva / tips ---------- */
+.thmv-wel-text .btn-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0 8px;
+}
+.thmv-wel-text .btn-actions .btn-full-filled { margin: 0; }
+.btn-booking { background: #003580 !important; border-color: #003580 !important; color: #fff !important; }
+.btn-airbnb  { background: #FF385C !important; border-color: #FF385C !important; color: #fff !important; }
+.btn-booking:hover { background: #fff !important; color: #003580 !important; }
+.btn-airbnb:hover  { background: #fff !important; color: #FF385C !important; }
+
+/* ---------- Aviso de temporada ---------- */
+.season-banner {
+    background: #FFF4E5;
+    border-left: 4px solid #C76B5D;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin: 0 auto;
+    max-width: 760px;
+    text-align: left;
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+.season-banner strong { color: #2A5B7F; }
+
+/* ---------- Barra fija "Reservar" sólo en móvil ---------- */
+.mobile-book-bar { display: none; }
+
+@media (max-width: 991px) {
+    .mobile-book-bar {
+        display: flex;
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        z-index: 1100;
+        gap: 8px;
+        padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(255,255,255,.96);
+        box-shadow: 0 -4px 16px rgba(0,0,0,.12);
+    }
+    .mobile-book-bar a {
+        flex: 1;
+        text-align: center;
+        padding: 12px 6px;
+        border-radius: 8px;
+        font-weight: 700;
+        font-size: 15px;
+        color: #fff;
+        text-decoration: none;
+    }
+    .mobile-book-bar .b-booking { background: #003580; }
+    .mobile-book-bar .b-airbnb  { background: #FF385C; }
+    body.has-book-bar { padding-bottom: 76px; }
+
+    /* Sección "Características": el fondo azul tapaba la primera tarjeta */
+    .thmv-hostel-features .thmv-blue-bg { display: none; }
+    .thmv-hostel-features .thmv-hostel-service-info {
+        background: #074365;
+        padding: 40px 24px;
+        border-radius: 12px;
+    }
+    .thmv-hostel-features .thmv-hostel-service { margin-top: 40px !important; }
+
+    /* Tarjetas de 4 columnas: una por fila y a todo el ancho */
+    .thmv-facilities-sec .row-cols-auto > * { width: 100%; }
+
+    /* Botones grandes y fáciles de tocar */
+    .thmv-wel-text .btn-actions .btn-full-filled {
+        flex: 1 1 100%;
+        text-align: center;
+        padding: 16px 12px;
+    }
+}
+
+/* Texto gris claro muy difícil de leer al sol: más contraste */
+.thmv-p-light { color: #5a6470 !important; }
