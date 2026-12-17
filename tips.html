@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Tips locales para tu estadía en Viña del Mar: Festival de Viña 2027, ferias, metro, farmacias 24/7, mapas y panoramas. Por Seba & Tania, anfitriones en Viana 33."/>
+  <meta name="theme-color" content="#2A5B7F"/>
+  <link rel="icon" type="image/png" href="assets/images/logo/logo-blue.png">
   <title>Tips & Links Locales | Seba & Tania • Viña Hosts</title>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
   <style>
@@ -87,6 +90,27 @@
     .back-home:hover {
       text-decoration: underline;
     }
+    .back-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--navy); color: #fff; font-weight: 600;
+      text-decoration: none; padding: 12px 20px; border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(42,91,127,.25); margin: 0 0 30px;
+    }
+    .tip-card a { display: block; margin: 6px 0; }
+    .tip-card .note { font-size: .9rem; color: #777; margin-top: 8px; }
+    .tip-card.season { border-left-color: var(--teal); background: #F0FDFA; }
+    .badge { display: inline-block; background: var(--teal); color: #fff; font-size: .75rem; font-weight: 600;
+      padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; letter-spacing: .03em; }
+    footer a { color: var(--navy); }
+    @media (max-width: 600px) {
+      header { padding: 28px 16px; }
+      header h1 { font-size: 1.7rem; }
+      header p { font-size: 1rem; }
+      .container { margin: 24px auto; padding: 0 14px; }
+      .tip-card { padding: 18px; }
+      .tip-card h3 { font-size: 1.2rem; }
+      .back-btn { width: 100%; justify-content: center; }
+    }
   </style>
 
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2578423485218635"
@@ -99,110 +123,68 @@
     <p>Como anfitriones locales, queremos que vivas Viña del Mar como nosotros: sin estrés, con buenos consejos y sin perder tiempo.</p>
   </header>
 <div class="container">
-  <!-- Botón de retorno (arriba) -->
-  <div style="text-align: left; margin: 20px 0 30px;">
-    <a href="index2esp.html"
-       style="display: inline-flex; 
-              align-items: center; 
-              gap: 8px;
-              background: #2A5B7F;
-              color: white !important;
-              font-family: 'Montserrat', sans-serif;
-              font-weight: 600;
-              font-size: 1rem;
-              text-decoration: none;
-              padding: 10px 20px;
-              border-radius: 8px;
-              box-shadow: 0 3px 8px rgba(42, 91, 127, 0.25);
-              transition: all 0.2s ease;">
-      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-        <path fill-rule="evenodd" d="M12 8a.5.5 0 0 1-.5.5H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5H11.5a.5.5 0 0 1 .5.5z"/>
-      </svg>
-      Volver a la página principal
-    </a>
+  <a href="index2esp.html" class="back-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M12 8a.5.5 0 0 1-.5.5H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5H11.5a.5.5 0 0 1 .5.5z"/></svg>
+    Volver a la página principal
+  </a>
+
+  <!-- ===== TEMPORADA DE VERANO (actualizar cada año: 30 dic – fin de febrero) ===== -->
+  <div class="tip-card season">
+    <span class="badge">Temporada 2027</span>
+    <h3>🎤 Festival Internacional de la Canción de Viña del Mar</h3>
+    <p>La 66ª edición será del <strong>lunes 22 al sábado 27 de febrero de 2027</strong> en el Anfiteatro de la Quinta Vergara, y la Gala será el <strong>viernes 19 de febrero</strong>. Desde el departamento llegas caminando. Esa semana la ciudad se llena: planifica tus traslados con tiempo.</p>
+    <a href="https://festivalvinadelmar.com/" target="_blank" rel="noopener">→ Programación y entradas (sitio del Festival)</a>
   </div>
-  <div class="container">
-    <!-- Ejemplo 1: BancoEstado QR -->
-    <div class="tip-card">
-      <h3>🚇 Metro sin tarjeta - App Bancoestado </h3>
-      <p>Usa la app del BancoEstado → Sección <strong>“Pasaje QR”</strong> → Escanea directamente en el torniquete del Metro.</p>
-      <a href="https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/productos-/pasaje-qr-efe---bancoestado.html" target="_blank">
-        → Guía oficial BancoEstado
-      </a>
-    </div>
 
-    <div class="tip-card">
-  <h3>🎭 Eventos y actividades oficiales</h3>
-  <p>¿Qué hay para hacer esta semana en Viña? El sitio oficial del municipio tiene calendario actualizado de festivales, conciertos, exposiciones y actividades al aire libre.</p>
-  <a href="https://visitavina.munivina.cl/actividades/" target="_blank">
-    → Ver actividades en Viña (sitio oficial)
-  </a>
-</div>
-
-      <div class="tip-card">
-  <h3>🎨 Feria Internacional de Artesanía</h3>
-  <p>Conoce la artesanía local e internacional! Siempre es un panorama imperdible. En Quinta Vergara desde el 3 de Enero al 1 de Febrero. Luego, en el mismo lugar se realiza feria del libro</p>
-  <a href="https://www.instagram.com/fiavichile/?hl=es" target="_blank">
-    → Ver Instagram de Feria Internacional de Artesanía
-  </a>
-</div>
-
-     <div class="tip-card">
-  <h3>🗺️ Mapas e información de la ciudad</h3>
-  <p>Viña tiene muchos sitios históricos y culturales!.</p>
-  <a href=" https://linktr.ee/revivevinadelmar?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnDCIBG8_TB9fGEyJK_FNz7XtR7--2b02SyMS2xqMyPBUGiEqamffR7dng9zk_aem_9Q591ZfBi6wXm--H_zwWkQ" target="_blank">
-    → Ver actividades en Viña (sitio oficial)
-  </a>
-</div>
+  <div class="tip-card season">
+    <span class="badge">Temporada 2027</span>
+    <h3>🎨 Feria Internacional de Artesanía</h3>
+    <p>Conoce la artesanía local e internacional. ¡Siempre es un panorama imperdible! Tradicionalmente se instala en la Quinta Vergara durante enero, y luego en el mismo lugar se realiza la feria del libro. Revisa su Instagram para las fechas exactas de este verano.</p>
+    <a href="https://www.instagram.com/fiavichile/" target="_blank" rel="noopener">→ Ver Instagram de la Feria Internacional de Artesanía</a>
+  </div>
 
   <div class="tip-card">
-  <h3>💊 Farmacias de turno 24/7</h3>
-  <p>En caso de emergencia, estas farmacias están abiertas las 24 horas, todos los días del año:</p>
-   
-    
-    <a href=" https://www.google.com/maps/dir/Viana+33,+Viña+del+Mar/Farmacia+Cruz+Verde+-+Av.+Valparaíso+404,+Viña+del+Mar,+Valparaíso/@-33.0247103,-71.5609087,17.5z/data=!4m13!4m12!1m5!1m1!1s0x9689ddfd6acf0d8d:0x2c08fe3905f0fb8d!2m2!1d-71.5621344!2d-33.0244874!1m5!1m1!1s0x9689dde27a8f68a9:0x2f72434041fd2dc0!2m2!1d-71.556928!2d-33.0244443?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
-    → Cruz Verde 24/7 (a 8 minutos caminando)
-  </a>
-    
-    <a href=" https://www.google.com/maps/dir/Viana+33,+Viña+del+Mar/Farmacias+Ahumada+-+Av.+Libertad+335,+Viña+del+Mar,+Valparaíso/@-33.0221907,-71.5567298,16.25z/data=!4m14!4m13!1m5!1m1!1s0x9689ddfd6acf0d8d:0x2c08fe3905f0fb8d!2m2!1d-71.5621344!2d-33.0244874!1m5!1m1!1s0x9689e6ca76b889d5:0xcb3bcd1465a4a1d7!2m2!1d-71.5511411!2d-33.0189807!3e2?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
-    → Ahumada 24/7
-  </a>
-    
-  <a href="https://seremienlinea.minsal.cl/asdigital/index.php?mfarmacias" target="_blank"> 
-    → Ver farmacias de turno actualizadas (sitio oficial). 
-    
-   <p> Debido a que las primeras dos farmacias abren 24/7, las de turno de este link no están abiertas 24/7, pero si están abiertas en ciertos horarios los días feriados. </p>
-  </a>
-     
+    <h3>🎭 Eventos y actividades oficiales</h3>
+    <p>¿Qué hay para hacer esta semana en Viña? El sitio oficial del municipio tiene el calendario actualizado de festivales, conciertos, exposiciones y actividades al aire libre.</p>
+    <a href="https://visitavina.munivina.cl/actividades/" target="_blank" rel="noopener">→ Ver actividades en Viña (sitio oficial)</a>
+  </div>
+
+  <div class="tip-card">
+    <h3>🚇 Metro sin tarjeta – App BancoEstado</h3>
+    <p>Usa la app de BancoEstado → sección <strong>“Pasaje QR”</strong> → escanea directamente en el torniquete del Metro.</p>
+    <a href="https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/productos-/pasaje-qr-efe---bancoestado.html" target="_blank" rel="noopener">→ Guía oficial BancoEstado</a>
+  </div>
+
+  <div class="tip-card">
+    <h3>🗺️ Mapas e información de la ciudad</h3>
+    <p>¡Viña tiene muchos sitios históricos y culturales!</p>
+    <a href="assets/maps/mapa-vina-simplificado.pdf" target="_blank" rel="noopener">→ Nuestro mapa simplificado (PDF)</a>
+    <a href="https://linktr.ee/revivevinadelmar?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnDCIBG8_TB9fGEyJK_FNz7XtR7--2b02SyMS2xqMyPBUGiEqamffR7dng9zk_aem_9Q591ZfBi6wXm--H_zwWkQ" target="_blank" rel="noopener">→ Revive Viña del Mar: mapas y rutas</a>
+  </div>
+
+  <div class="tip-card">
+    <h3>🌱 Jardín Botánico Nacional</h3>
+    <p>Panorama imperdible si te gusta la naturaleza.</p>
+    <a href="https://jbn.cl/" target="_blank" rel="noopener">→ Ver sitio oficial del Jardín Botánico Nacional</a>
+  </div>
+
+  <div class="tip-card">
+    <h3>💊 Farmacias 24/7</h3>
+    <p>En caso de emergencia, estas farmacias están abiertas las 24 horas, todos los días del año:</p>
+    <a href="https://www.google.com/maps/dir/Viana+33,+Viña+del+Mar/Farmacia+Cruz+Verde+-+Av.+Valparaíso+404,+Viña+del+Mar,+Valparaíso/@-33.0247103,-71.5609087,17.5z/data=!4m13!4m12!1m5!1m1!1s0x9689ddfd6acf0d8d:0x2c08fe3905f0fb8d!2m2!1d-71.5621344!2d-33.0244874!1m5!1m1!1s0x9689dde27a8f68a9:0x2f72434041fd2dc0!2m2!1d-71.556928!2d-33.0244443?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">→ Cruz Verde 24/7 (a 8 minutos caminando)</a>
+    <a href="https://www.google.com/maps/dir/Viana+33,+Viña+del+Mar/Farmacias+Ahumada+-+Av.+Libertad+335,+Viña+del+Mar,+Valparaíso/@-33.0221907,-71.5567298,16.25z/data=!4m14!4m13!1m5!1m1!1s0x9689ddfd6acf0d8d:0x2c08fe3905f0fb8d!2m2!1d-71.5621344!2d-33.0244874!1m5!1m1!1s0x9689e6ca76b889d5:0xcb3bcd1465a4a1d7!2m2!1d-71.5511411!2d-33.0189807!3e2?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">→ Ahumada 24/7</a>
+    <a href="https://seremienlinea.minsal.cl/asdigital/index.php?mfarmacias" target="_blank" rel="noopener">→ Farmacias de turno (sitio oficial)</a>
+    <p class="note">Las farmacias de turno de este último link no abren 24/7, pero sí en ciertos horarios los días feriados.</p>
+  </div>
+
+  <!-- Para agregar un tip: copia un bloque <div class="tip-card"> y edítalo -->
 </div>
-    
-    <!-- AQUÍ AGREGARÁS MÁS TIPS (copia este bloque y edita) -->
-    <!--
-    <div class="tip-card">
-      <h3>🚌 Buses entre Viña y Valparaíso</h3>
-      <p>Usa la app <strong>Red Poniente</strong> para ver rutas en tiempo real y pagar con tarjeta.</p>
-      <a href="https://redponiente.cl" target="_blank">→ redponiente.cl</a>
-    </div>
-    -->
- <!-- Botón de retorno 1 
-    <div style="text-align: center; margin: 30px 0;">
-      <a href="index2esp.html" ...>← Volver a la página principal</a>
-    </div> -->
-    <!-- Botón de retorno2 
-    <a href="index2esp.html" class="back-home">← Volver a la página principal</a>
-  </div>-->
-    
-<div class="tip-card">
-  <h3>🌱 Jardín Botánico Nacional</h3>
-  <p>Panorama imperdible si te gusta la naturaleza.</p>
-  <a href="https://jbn.cl/" target="_blank">
-    → Ver sitio oficial de Jardín Botánico Nacional
-  </a>
-</div>
-  <footer>
-    <p>Hecho con ❤️ por Seba & Tania • Anfitriones locales en Viña del Mar</p>
-    <p>“En Viña, summer never ends.”</p>
-  </footer>
+
+<footer>
+  <p>Hecho con ❤️ por Seba & Tania • Anfitriones locales en Viña del Mar</p>
+  <p>“En Viña, summer never ends.”</p>
+  <p><a href="index2esp.html">Inicio</a> · <a href="privacidad.html">Políticas de Privacidad</a></p>
+</footer>
 
 </body>
 </html>
