@@ -1,0 +1,110 @@
+/* =========================================================
+   Estilo playero Seba & Tania: arena, mar y atardecer.
+   Se carga al final, después de mobile-fixes.css.
+   ========================================================= */
+:root{
+  --ocean:#0a5d86; --ocean-deep:#063a57; --sea:#17a2b8; --foam:#e6f7fb;
+  --sand:#f6ead7; --sand-2:#fbf5ec; --sunset:#f28c6b; --coral:#e0675a;
+}
+
+body{background:var(--sand-2)}
+
+/* Fondo de arena suave en la portada */
+.thmv-header-sec{
+  background:
+    radial-gradient(700px 380px at 12% 85%, rgba(242,140,107,.14), transparent 70%),
+    linear-gradient(180deg, #fff 0%, var(--sand-2) 100%);
+}
+
+/* Botones redondeados tipo playa */
+.btn-full-filled{
+  border-radius:999px !important;
+  border-width:0 !important;
+  box-shadow:0 8px 20px rgba(10,93,134,.18);
+  letter-spacing:.3px;
+}
+.btn-full-filled:hover{transform:translateY(-2px); box-shadow:0 12px 26px rgba(10,93,134,.25)}
+.thmv-wel-text .btn-actions + .btn-actions .btn-full-filled{
+  background:#fff !important; color:var(--ocean) !important; border:2px solid var(--ocean) !important; box-shadow:none;
+}
+.thmv-wel-text .btn-actions + .btn-actions .btn-full-filled:hover{background:var(--ocean) !important; color:#fff !important}
+
+/* Fotos de la portada con bordes suaves */
+.thmv-top-right-banner .welcome-slider{border-radius:28px 0 0 28px; overflow:hidden; box-shadow:0 20px 50px rgba(6,58,87,.18)}
+
+/* Ola de transición después de la portada */
+.map-section{
+  position:relative;
+  background:linear-gradient(180deg, var(--foam) 0%, var(--sand) 100%) !important;
+  padding-top:70px !important;
+}
+.map-section::before{
+  content:""; position:absolute; left:0; right:0; top:-1px; height:46px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 0h1440v28c-120 18-240 30-360 22S840 10 720 14 480 46 360 46 120 30 0 22z' fill='%23fbf5ec'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+}
+.map-section h3{font-family:"Domine",serif}
+.map-section a{border-radius:999px !important; box-shadow:0 8px 18px rgba(13,148,136,.25)}
+.season-banner{background:#fff; border-left-color:var(--sunset); box-shadow:0 6px 18px rgba(242,140,107,.15)}
+
+/* Tarjetas de "Nuestro departamento", gastronomía, playa, sitios */
+.thmv-facilities-sec{background:var(--sand) !important; padding-top:60px !important}
+.thmv-facilities-sec .row > div{
+  background:#fff; border-radius:22px; padding:16px 16px 22px;
+  box-shadow:0 10px 26px rgba(120,90,50,.10); transition:transform .25s, box-shadow .25s;
+}
+.thmv-facilities-sec .row{gap:22px 0}
+@media (min-width:992px){
+  .thmv-facilities-sec .row{flex-wrap:nowrap; gap:20px}
+  .thmv-facilities-sec .row > div{flex:1 1 0; width:auto}
+}
+.thmv-facilities-sec .row > div:hover{transform:translateY(-4px); box-shadow:0 16px 32px rgba(120,90,50,.16)}
+.thmv-facilities-img img{border-radius:16px; width:100%; aspect-ratio:4/3; object-fit:cover}
+.thmv-facilities-info h5 strong{color:var(--coral)}
+
+/* Características: degradado de océano */
+.thmv-blue-bg:before{background:linear-gradient(160deg, var(--ocean) 0%, var(--ocean-deep) 100%) !important; border-radius:0 32px 32px 0}
+@media (max-width:991px){
+  .thmv-hostel-features .thmv-hostel-service-info{background:linear-gradient(160deg, var(--ocean), var(--ocean-deep)) !important; border-radius:22px !important}
+}
+.thmv-service-box{border-radius:18px}
+.thmv-svg-icon img{filter:drop-shadow(0 4px 8px rgba(23,162,184,.25))}
+
+/* "Verano todo el año": foto con bordes y tono atardecer */
+.thmv-explore-grid{background:linear-gradient(180deg, var(--sand-2), #fff)}
+.thmv-expogird-img img{border-radius:26px; box-shadow:0 20px 44px rgba(242,140,107,.22)}
+.thmv-expo-name h3{background:linear-gradient(90deg, var(--ocean), var(--coral)); -webkit-background-clip:text; background-clip:text; color:transparent}
+
+/* Pie de página: mar profundo con ola */
+footer.thmv-foot-small{position:relative; background:linear-gradient(180deg, var(--ocean) 0%, var(--ocean-deep) 100%) !important; margin-top:40px}
+footer.thmv-foot-small::before{
+  content:""; position:absolute; left:0; right:0; top:-38px; height:40px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 60V30c120-20 240-30 360-22s240 34 360 30 240-34 360-36 240 14 360 26v32z' fill='%230a5d86'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+}
+footer .thmv-footer, footer .thmv-footer-bottom{background:transparent !important}
+footer .thmv-footer a:hover{color:#ffd7c9 !important}
+
+/* Barra de reserva móvil con esquinas suaves */
+@media (max-width:991px){
+  .mobile-book-bar{border-radius:18px 18px 0 0}
+  .mobile-book-bar a{border-radius:999px}
+}
+
+/* Texto de las tarjetas más legible */
+p.thmv-p-light{opacity:1 !important; color:#5b6670 !important}
+
+/* Logo del pie de página a tamaño moderado */
+footer .footer-logo{max-width:200px; width:100%; height:auto; margin-bottom:10px}
+
+/* Menú de PC: 6 opciones en una sola línea */
+@media (min-width:992px){
+  .thmv-nav-menu-list li a{padding:0 16px; font-size:15px}
+  .thmv-nav-menu-list li a:hover{color:var(--coral)}
+}
+@media (min-width:992px) and (max-width:1199px){
+  .thmv-nav-menu-list li a{padding:0 10px}
+}
+
+/* En celular la foto de portada va a todo el ancho, sin esquinas */
+@media (max-width:991px){
+  .thmv-top-right-banner .welcome-slider{border-radius:0}
+}
