@@ -1,0 +1,25 @@
+:root{--navy:#2A5B7F;--teal:#0D9488;--terra:#C76B5D;--sand:#FFF7EE}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Montserrat',system-ui,sans-serif;color:#333;line-height:1.75;background:#fff}
+.g-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid #eee;flex-wrap:wrap}
+.g-top img{height:46px;width:auto}
+.g-top nav a{color:var(--navy);text-decoration:none;font-weight:600;margin-left:16px;font-size:.95rem}
+.g-hero{background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;padding:44px 20px;text-align:center}
+.g-hero h1{font-family:'Playfair Display',serif;font-weight:500;font-size:2.3rem;margin:0 0 10px;line-height:1.25}
+.g-hero p{max-width:720px;margin:0 auto;opacity:.92;font-size:1.08rem}
+article{max-width:780px;margin:0 auto;padding:28px 20px 40px}
+article h2{font-family:'Playfair Display',serif;color:var(--navy);font-size:1.6rem;margin:2.2rem 0 .6rem;line-height:1.3}
+article h3{color:var(--navy);font-size:1.15rem;margin:1.6rem 0 .4rem}
+article a{color:var(--teal);font-weight:600}
+article ul{padding-left:1.2rem}
+.g-meta{color:#777;font-size:.9rem}
+.g-tip{background:var(--sand);border-left:4px solid var(--terra);padding:14px 18px;border-radius:8px;margin:1.4rem 0}
+.g-cta{background:#F0FDFA;border:1px solid #cdeee9;border-radius:12px;padding:22px;margin:2.4rem 0;text-align:center}
+.g-cta a{display:inline-block;margin:6px;padding:12px 22px;border-radius:8px;color:#fff;text-decoration:none}
+.g-cta .air{background:#FF385C}.g-cta .bk{background:#003580}
+.g-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:1rem}
+.g-more a{display:block;padding:14px 16px;border:1px solid #e5e7eb;border-radius:10px;text-decoration:none;color:var(--navy)}
+.g-more a:hover{border-color:var(--teal)}
+footer{text-align:center;padding:28px 16px;background:#f8f9fa;color:#666;font-size:.9rem}
+footer a{color:var(--navy)}
+@media(max-width:600px){.g-hero{padding:32px 16px}.g-hero h1{font-size:1.75rem}.g-top nav a{margin-left:10px;font-size:.88rem}article{padding:20px 16px 32px}article h2{font-size:1.35rem}.g-cta a{display:block}}
